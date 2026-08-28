@@ -1,0 +1,50 @@
+{
+  "PedestalType": "Weapon",
+  "CategoryId": "Items.Weapons",
+  "ExcludedCategories": [
+    "Hexcode.Staves"
+  ],
+  "Slots": {
+    "Primary": {
+      "Label": "Primary",
+      "Description": "Execute when hitting Primary"
+    },
+    "Secondary": {
+      "Label": "Secondary",
+      "Description": "Execute when hitting Secondary"
+    },
+    "Use": {
+      "Label": "Use",
+      "Description": "Execute when using the item"
+    },
+    "Ability1": {
+      "Label": "Ability 1",
+      "Description": "Execute on the Ability 1 keybind (Q)"
+    },
+    "Ability2": {
+      "Label": "Ability 2",
+      "Description": "Execute on the Ability 2 keybind (E)"
+    },
+    "Ability3": {
+      "Label": "Ability 3",
+      "Description": "Execute on the Ability 3 keybind (R)"
+    },
+    "OnAttack": {
+      "Label": "On Hit",
+      "Description": "Execute when a melee attack lands; defaults to the entity hit"
+    },
+    "OnShoot": {
+      "Label": "On Shoot",
+      "Description": "Execute when a projectile fired by this weapon hits an entity"
+    },
+    "Block": {
+      "Label": "On Block",
+      "Description": "Execute when blocking incoming damage with this weapon"
+    }
+  },
+  "Defaults": {
+    "HexStats": {
+      "InitialVolatility": 30
+    }
+  }
+}

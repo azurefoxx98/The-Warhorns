@@ -1,0 +1,19 @@
+{
+  "PedestalType": "Weapon",
+  "CategoryId": "WarHornsCategory.WarHorns",
+  "Slots": {
+    "Secondary": {
+      "Label": "HornBlast",
+      "Description": "Execute when sounding horn."
+    }
+  },
+  "Defaults": {
+    "HexStorageType": "Overlay",
+    "HexStats": {
+      "InitialVolatility": 40,
+      "InitialResources": {
+        "Arcane": 30
+      }
+    }
+  }
+}

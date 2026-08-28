@@ -1,0 +1,15 @@
+{
+  "Group": "LadyPaladra",
+  "Name": "War Horns",
+  "Version": "1.2.0",
+  "Description": "",
+  "Authors": [],
+  "Website": "",
+  "ServerVersion": ">=0.6.0 <0.7.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
